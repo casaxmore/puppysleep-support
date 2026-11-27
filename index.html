@@ -1,101 +1,214 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Puppy Sleep - Official Support</title>
-    <meta name="description" content="Official support and contact information for the Puppy Sleep app.">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            text-align: center;
-        }
-        .container {
-            max-width: 600px;
-            margin: 50px auto;
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        }
-        img {
-            width: 100px;
-            margin-bottom: 20px;
-        }
-        h1 {
-            color: #333;
-        }
-        p {
-            color: #555;
-            line-height: 1.5;
-        }
-        .support-details {
-            margin-top: 24px;
-            padding: 18px;
-            background-color: #f7f7f8;
-            border-radius: 8px;
-            text-align: left;
-        }
-        .support-details h2 {
-            margin: 0 0 10px;
-            color: #333;
-            font-size: 20px;
-        }
-        .support-details ul {
-            margin: 10px 0 0;
-            padding-left: 22px;
-            color: #555;
-            line-height: 1.6;
-        }
-        .email {
-            color: #0066cc;
-            font-weight: 600;
-        }
-        .updated {
-            margin-top: 28px;
-            color: #777;
-            font-size: 14px;
-        }
-        .button {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 10px 20px;
-            color: white;
-            background-color: #007bff;
-            text-decoration: none;
-            border-radius: 5px;
-            font-size: 16px;
-        }
-        .button:hover {
-            background-color: #0056b3;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="We want your experience with Puppy Sleep to feel simple. Find a quick answer or tell us how we can help.">
+  <title>Puppy Sleep · Help &amp; contact</title>
+  <link rel="icon" href="icono.jpg" type="image/jpeg">
+  <style>
+    :root{--paper:#f6f7fb;--white:#fff;--ink:#111d35;--muted:#46536b;--green:#234d87;--pine:#13254a;--line:#dce3ef;--mint:#f5d194;--radius:26px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}a{color:inherit}button{font:inherit}a,button,summary{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3976bc;outline-offset:5px}a{text-underline-offset:4px}.wrap{max-width:1140px;margin:auto;padding:0 36px}.skip{position:absolute;top:-80px;left:20px;background:var(--pine);color:white;padding:12px;z-index:10}.skip:focus{top:10px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:17px;font-weight:750;letter-spacing:-.4px}.brand img{width:42px;height:42px;border-radius:12px;border:1px solid #152b2510}.brand small{display:block;font-weight:450;font-size:12px;letter-spacing:.1px;color:var(--muted)}.nav{display:flex;gap:28px;align-items:center}.nav>a{font-size:13px;text-decoration:none;color:var(--muted);font-weight:600}.nav>a:hover{color:var(--green)}.languages{display:flex;padding:4px;border:1px solid var(--line);border-radius:50px;gap:2px}.languages button{border:0;background:transparent;color:var(--muted);padding:7px 11px;border-radius:24px;cursor:pointer;font-size:12px;font-weight:650;min-height:36px}.languages button[aria-pressed="true"]{background:var(--pine);color:white}
+    .hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:72px;padding:82px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:750;letter-spacing:1.8px;text-transform:uppercase;color:var(--green)}.dot{width:7px;height:7px;border-radius:50%;background:#b07a29;box-shadow:0 0 0 5px #b07a2916}h1{font-size:clamp(42px,5.1vw,66px);line-height:1.08;letter-spacing:-2.8px;font-weight:720;margin:24px 0}h1 span{display:block;color:var(--green)}.lead{font-size:17px;line-height:1.75;color:var(--muted);max-width:460px}.hero-note{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin-top:30px}.hero-note svg{width:15px;height:15px;flex:none}
+    .contact-card{position:relative;overflow:hidden;background:var(--pine);color:white;border-radius:var(--radius);padding:35px;box-shadow:0 20px 55px #13254a13}.contact-card:before{content:"";position:absolute;right:-75px;top:-100px;width:270px;height:270px;border:1px solid #ffffff13;border-radius:50%;pointer-events:none}.contact-card:after{content:"";position:absolute;right:-50px;top:-75px;width:220px;height:220px;border:1px solid #ffffff13;border-radius:50%;pointer-events:none}.contact-top{display:flex;justify-content:space-between;align-items:center;gap:16px}.contact-icon{width:50px;height:50px;display:grid;place-items:center;border:1px solid #ffffff28;border-radius:16px;color:#f5d194}.contact-icon svg{width:24px;height:24px}.contact-label{font-size:10px;letter-spacing:1.4px;text-transform:uppercase;color:#e3ebfc}.contact-card h2{font-size:27px;line-height:1.2;letter-spacing:-.8px;margin:28px 0 12px}.contact-card p{font-size:14px;color:#d6e1f6;margin:0 0 24px}.email{display:inline-block;font-size:clamp(16px,2vw,21px);font-weight:550;letter-spacing:-.3px;text-decoration:none;margin-bottom:26px;overflow-wrap:anywhere}.email:hover{text-decoration:underline}.contact-button{position:relative;display:flex;justify-content:space-between;gap:14px;align-items:center;padding:15px 19px;background:var(--mint);border-radius:12px;color:var(--pine);text-decoration:none;font-size:14px;font-weight:700;min-height:50px;transition:background .2s,transform .2s}.contact-button:hover{background:#ffe3ac;transform:translateY(-2px)}.contact-button svg{width:18px;height:18px;flex:none}.mail-note{display:block;margin-top:12px;font-size:11px;color:#cbd9f3;text-align:center}
+    .preparation{background:#ecf0e6;border:1px solid #e0e7d9;border-radius:var(--radius);padding:28px 30px 30px}.section-label{font-size:11px;letter-spacing:1.5px;font-weight:750;text-transform:uppercase;color:var(--green)}.prep-heading{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:25px}.prep-heading h2{font-size:21px;line-height:1.3;letter-spacing:-.6px;margin:8px 0 0}.prep-heading>p{font-size:12px;color:var(--muted);margin:0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;list-style:none;padding:0;margin:0}.step-title{display:flex;gap:10px;align-items:center;font-size:13px;font-weight:700}.number{width:25px;height:25px;border-radius:50%;background:#dce6d2;color:#466847;display:grid;place-items:center;font-size:11px;flex:none}.steps p{margin:9px 0 0 35px;font-size:12px;color:var(--muted);line-height:1.75}
+    .faq{display:grid;grid-template-columns:.65fr 1.35fr;gap:65px;padding:78px 0}.faq-heading{position:sticky;top:28px;align-self:start}.faq-heading h2{font-size:35px;line-height:1.15;letter-spacing:-1.2px;margin:13px 0 16px}.faq-heading p{font-size:14px;color:var(--muted);margin:0;max-width:250px}.faq-list{border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line)}summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;min-height:76px;padding:20px 0;font-size:14px;font-weight:650;line-height:1.5}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:23px;font-weight:400;color:var(--green);flex:none;width:22px;text-align:center}details[open] summary:after{content:"−"}.answer{padding:0 35px 24px 0;font-size:13px;line-height:1.85;color:var(--muted)}.answer p{margin:0 0 12px}.answer p:last-child{margin:0}.answer a{color:var(--green)}
+    .closing{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:26px 30px;border:1px solid var(--line);border-radius:20px;background:#fff9;margin-bottom:55px}.closing h2{font-size:17px;letter-spacing:-.3px;margin:0 0 4px}.closing p{font-size:13px;color:var(--muted);margin:0}.closing a{font-size:13px;font-weight:650;text-decoration:none;color:var(--green);white-space:nowrap;padding:12px 0}.closing a:hover{text-decoration:underline}footer{border-top:1px solid var(--line);padding:24px 0 30px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.footer-brand{font-weight:650;color:var(--ink)}footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+    @media(max-width:850px){.hero{gap:35px;padding:60px 0}.wrap{padding:0 25px}.hero h1{font-size:48px;letter-spacing:-2px}.contact-card{padding:28px}.faq{gap:35px}.prep-heading{display:block}.prep-heading>p{margin-top:12px}.steps{gap:18px}}
+    @media(max-width:620px){.wrap{padding:0 20px}header{padding:20px 0}.nav{gap:0}.nav>a{display:none}.brand{font-size:16px}.brand img{width:38px;height:38px}.hero{grid-template-columns:1fr;padding:42px 0;gap:30px}.hero h1{font-size:48px;margin:22px 0;letter-spacing:-2px}.lead{font-size:16px}.hero-note{margin-top:20px}.contact-card{padding:28px}.contact-card h2{margin-top:24px}.email{font-size:21px}.steps{grid-template-columns:1fr;gap:20px}.steps p{font-size:13px}.preparation{padding:25px}.prep-heading{margin-bottom:22px}.faq{grid-template-columns:1fr;gap:24px;padding:48px 0}.faq-heading{position:static}.faq-heading h2{font-size:30px}.faq-heading p{max-width:none}.closing{align-items:flex-start;flex-direction:column;gap:10px;padding:24px;margin-bottom:38px}footer{flex-direction:column;gap:8px}summary{font-size:14px;min-height:72px}.answer{font-size:14px}.hero-note{line-height:1.6}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+    .privacy-summary{border-top:1px solid #ffffff26;margin-top:20px;padding-top:15px;font-size:12px;line-height:1.7;color:#d5e2d7}.contact-card .privacy-summary p{font-size:12px;line-height:1.7;margin:5px 0 9px;color:#d6e1f6}.privacy-summary strong{font-weight:650;color:#fff}.privacy-summary a{font-weight:600;color:#e1f0d9}footer{flex-wrap:wrap}
+  </style>
 </head>
 <body>
-    <div class="container">
-        <img src="icono.jpg" alt="Puppy Sleep app icon">
-        <h1>Puppy Sleep Support</h1>
-        <p>This is the official support page for the Puppy Sleep app.</p>
-
-        <div class="support-details">
-            <h2>How can we help?</h2>
-            <p>Contact us if you have questions, need technical assistance, want to report a problem, or need help with a purchase.</p>
-            <ul>
-                <li>App features and technical issues</li>
-                <li>Purchases and purchase restoration</li>
-                <li>Privacy questions and feedback</li>
-            </ul>
-        </div>
-
-        <p><strong>Official support email</strong><br>
-            <a class="email" href="mailto:casaxmore@gmail.com?subject=Puppy%20Sleep%20Support">casaxmore@gmail.com</a>
-        </p>
-        <p>When contacting support, please include your device model, iOS version, and a brief description of the issue.</p>
-        <a href="mailto:casaxmore@gmail.com?subject=Puppy%20Sleep%20Support" class="button">Contact Official Support</a>
-        <p class="updated">Support information updated September 18, 2026.</p>
-    </div>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="wrap">
+  <header>
+    <a href="./" class="brand" aria-label="Puppy Sleep"><img src="icono.jpg" alt="" width="42" height="42"><span>Puppy Sleep<small data-i18n="brandSubtitle">Help &amp; contact</small></span></a>
+    <nav class="nav" aria-label="Main navigation" data-label="nav">
+      <a href="#preguntas" data-i18n="navFaq">Frequently asked questions</a>
+      <a href="#contacto" data-i18n="navContact">Contact</a>
+      <div class="languages" role="group" aria-label="Language" data-label="language">
+        <button type="button" lang="es" data-language="es" aria-pressed="false" aria-label="Español">ES</button>
+        <button type="button" lang="en" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <div class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="eyebrow">OFFICIAL SUPPORT · CASAXMORE</span></div>
+        <h1 id="hero-title"><span style="color:var(--ink)" data-i18n="headline">Need a little help?</span><span data-i18n="headlineAccent">We’re right here.</span></h1>
+        <p class="lead" data-i18n="intro">Puppy Sleep listens for nighttime sounds, plays your chosen calming routine and keeps a Night Journal. Find help with setup, playback or purchases.</p>
+        <p class="hero-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span data-i18n="direct">A direct line to the developer.</span></p>
+      </div>
+      <section class="contact-card" id="contacto" aria-labelledby="contact-title">
+        <div class="contact-top"><div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></div><span class="contact-label" data-i18n="contactTag">LET’S TALK</span></div>
+        <h2 id="contact-title" data-i18n="contactTitle">A question, an idea. We’re listening.</h2>
+        <p data-i18n="contactText">If something isn’t working as expected or you have a suggestion, send us an email.</p>
+        <a href="mailto:casaxmore@gmail.com" class="email">casaxmore@gmail.com</a>
+        <a class="contact-button" id="email-support" href="mailto:casaxmore@gmail.com?subject=Puppy%20Sleep%20%E2%80%94%20Support"><span data-i18n="contactButton">Email support</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <small class="mail-note" data-i18n="mailNote">Opens your email app.</small>
+        <aside class="privacy-summary" aria-label="Contact privacy" data-label="privacyLabel">
+          <strong data-i18n="privacyTitle">Your privacy</strong>
+          <p data-i18n="privacySummary">José Manuel Casabona (Casaxmore) uses the information you email to answer your request: app support on a contractual basis, and general enquiries on a legitimate-interest basis. Gmail and GitHub provide email and hosting, which may involve international processing. You can exercise your data-protection rights by emailing us.</p>
+          <a data-privacy-link href="privacy.html?lang=en" data-i18n="privacyDetails">Read the privacy notice</a>
+        </aside>
+      </section>
+    </section>
+    <section class="preparation" aria-labelledby="prepare-title">
+      <div class="prep-heading"><div><span class="section-label" data-i18n="prepareTag">HELP US HELP YOU</span><h2 id="prepare-title" data-i18n="prepareTitle">Three details make a difference.</h2></div><p data-i18n="prepareNote">You can include these in your message.</p></div>
+      <ol class="steps">
+        <li><div class="step-title"><span class="number" aria-hidden="true">01</span><span data-i18n="deviceTitle">Your device</span></div><p data-i18n="deviceText">Your iPhone or iPad model, iOS or iPadOS version, and Puppy Sleep app version.</p></li>
+        <li><div class="step-title"><span class="number" aria-hidden="true">02</span><span data-i18n="issueTitle">What happened</span></div><p data-i18n="issueText">What you were trying to do, what you expected, and what happened instead. A screenshot can help.</p></li>
+        <li><div class="step-title"><span class="number" aria-hidden="true">03</span><span data-i18n="contextTitle">A little context</span></div><p data-i18n="contextText">Let us know if it concerns a sound, automatic mode, or a purchase. Don’t send passwords or payment details.</p></li>
+      </ol>
+    </section>
+    <section class="faq" id="preguntas" aria-labelledby="faq-title">
+      <div class="faq-heading"><span class="section-label" data-i18n="faqTag">QUICK ANSWERS</span><h2 id="faq-title" data-i18n="faqTitle">Before you write.</h2><p data-i18n="faqIntro">These answers may help you get back to enjoying the app.</p></div>
+      <div class="faq-list">
+        <details><summary data-i18n="qAutomatic">Automatic mode isn’t responding?</summary><div class="answer"><p data-i18n="aAutomatic">On the home screen, check that Automatic Mode is on and that the selected routine is available. Allow microphone access in your device settings.</p><p data-i18n="aAutomaticExtra">Adjust Night monitor sensitivity in the app’s settings if quiet sounds are missed or background noise triggers playback.</p></div></details>
+        <details><summary data-i18n="qSound">I can’t hear the sound. What should I check?</summary><div class="answer"><p data-i18n="aSound">Try a preview in the sound picker. Check the routine volume, device volume and whether audio is going to headphones or a Bluetooth speaker.</p></div></details>
+        <details><summary data-i18n="qPurchase">I already purchased Premium. How do I restore it?</summary><div class="answer"><p data-i18n="aPurchase">Open Settings in Puppy Sleep and tap “Restore purchases”. Use the same Apple Account you used for the purchase. App updates preserve access to valid purchases.</p><p data-i18n="aPurchaseExtra">If access isn’t restored, email us and describe what happens. We don’t need your password or card details.</p></div></details>
+        <details><summary data-i18n="qPlan">What does the Night Journal save?</summary><div class="answer"><p data-i18n="aPlan">The journal shows when sounds triggered a routine and which routine played. Open a session to see its timeline. Premium lets you compare detections across recent sessions.</p><p data-i18n="aPlanExtra">The journal stays on your device and does not contain monitored audio.</p></div></details>
+        <details><summary data-i18n="qFeedback">Can I suggest an improvement?</summary><div class="answer"><p data-i18n="aFeedback">Absolutely. Tell us what you would like to do and when it would be useful. Your feedback helps shape the next improvements to Puppy Sleep.</p></div></details>
+      </div>
+    </section>
+    <section class="closing" aria-labelledby="closing-title"><div><h2 id="closing-title" data-i18n="closingTitle">Still have a question?</h2><p data-i18n="closingText">Tell us what’s happening and we’ll look into it with you.</p></div><a href="#contacto" data-i18n="closingButton">Contact Casaxmore ↗</a></section>
+  </main>
+  <footer><span><span class="footer-brand">Puppy Sleep</span> <span aria-hidden="true">/</span> Casaxmore</span><span data-i18n="footer">Support for the iPhone and iPad app.</span><a data-privacy-link href="privacy.html?lang=en" data-i18n="privacyFooter">Privacy</a><a href="mailto:casaxmore@gmail.com">casaxmore@gmail.com</a></footer>
+</div>
+<script>
+  'use strict';
+  const messages = {
+  "es": {
+    "privacyLabel": "Privacidad del contacto",
+    "privacyTitle": "Tu privacidad",
+    "privacySummary": "José Manuel Casabona (Casaxmore) utiliza los datos que envías por correo para atender tu solicitud: el soporte de la app sobre una base contractual y las consultas generales por interés legítimo. Gmail y GitHub prestan los servicios de correo y alojamiento, que pueden implicar tratamiento internacional. Puedes ejercer tus derechos de protección de datos escribiéndonos.",
+    "privacyDetails": "Leer el aviso de privacidad",
+    "privacyFooter": "Privacidad",
+    "skip": "Saltar al contenido",
+    "brandSubtitle": "Ayuda y contacto",
+    "nav": "Navegación principal",
+    "language": "Idioma",
+    "navFaq": "Preguntas frecuentes",
+    "navContact": "Contacto",
+    "eyebrow": "SOPORTE OFICIAL · CASAXMORE",
+    "headline": "¿Necesitas ayuda?",
+    "headlineAccent": "Estamos cerca.",
+    "intro": "Puppy Sleep detecta sonidos nocturnos, reproduce la rutina que elijas y guarda un diario. Encuentra ayuda con la configuración, la reproducción o las compras.",
+    "direct": "Contacto directo con el desarrollador.",
+    "contactTag": "HABLEMOS",
+    "contactTitle": "Una consulta, una idea. Te escuchamos.",
+    "contactText": "Si algo no funciona como esperabas o tienes una sugerencia, escríbenos por correo.",
+    "contactButton": "Escribir a soporte",
+    "mailNote": "Se abrirá tu aplicación de correo.",
+    "prepareTag": "PARA AYUDARTE MEJOR",
+    "prepareTitle": "Tres detalles que nos vienen bien.",
+    "prepareNote": "Puedes incluirlos en tu mensaje.",
+    "deviceTitle": "Tu dispositivo",
+    "deviceText": "Modelo de iPhone o iPad, versión de iOS o iPadOS y versión de Puppy Sleep.",
+    "issueTitle": "Qué ha ocurrido",
+    "issueText": "Qué intentabas hacer, qué esperabas y qué ha pasado. Una captura puede ayudar.",
+    "contextTitle": "Un poco de contexto",
+    "contextText": "Indica si afecta a un sonido, al modo automático o a una compra. No envíes contraseñas ni datos de pago.",
+    "faqTag": "RESPUESTAS RÁPIDAS",
+    "faqTitle": "Antes de escribirnos.",
+    "faqIntro": "Estas respuestas pueden ayudarte a seguir disfrutando de la app.",
+    "qAutomatic": "¿El modo automático no responde?",
+    "aAutomatic": "Comprueba en la pantalla principal que el modo automático esté activo y que la rutina elegida esté disponible. Permite el acceso al micrófono en los ajustes del dispositivo.",
+    "aAutomaticExtra": "Ajusta la sensibilidad del monitor nocturno si no detecta sonidos suaves o si el ruido de fondo activa la reproducción.",
+    "qSound": "No oigo el sonido. ¿Qué puedo revisar?",
+    "aSound": "Prueba una muestra en el selector de sonidos. Revisa el volumen de la rutina y del dispositivo, y comprueba si el audio sale por auriculares o un altavoz Bluetooth.",
+    "qPurchase": "Ya compré Premium. ¿Cómo lo recupero?",
+    "aPurchase": "Abre Ajustes dentro de Puppy Sleep y pulsa «Restaurar compras». Utiliza la misma cuenta de Apple con la que realizaste la compra. Las actualizaciones de la app mantienen el acceso a las compras válidas.",
+    "aPurchaseExtra": "Si el acceso no se recupera, escríbenos indicando qué sucede. No necesitamos tu contraseña ni los datos de tu tarjeta.",
+    "qPlan": "¿Qué guarda el diario nocturno?",
+    "aPlan": "El diario muestra cuándo un sonido activó una rutina y cuál se reprodujo. Abre una sesión para consultar su cronología. Con Premium puedes comparar las detecciones de las sesiones recientes.",
+    "aPlanExtra": "El diario se guarda en el dispositivo y no contiene el audio del monitor.",
+    "qFeedback": "¿Puedo proponer una mejora?",
+    "aFeedback": "Por supuesto. Cuéntanos qué te gustaría poder hacer y en qué situación te resultaría útil. Tus comentarios ayudan a orientar las próximas mejoras de Puppy Sleep.",
+    "closingTitle": "¿Tu duda sigue sin respuesta?",
+    "closingText": "Cuéntanos tu caso y lo revisamos contigo.",
+    "closingButton": "Contactar con Casaxmore ↗",
+    "footer": "Soporte para la app de iPhone y iPad.",
+    "pageTitle": "Puppy Sleep · Ayuda y contacto",
+    "subject": "Puppy Sleep — Soporte",
+    "emailBody": "Hola, necesito ayuda con Puppy Sleep.\n\nModelo del dispositivo:\nVersión de iOS / iPadOS:\nVersión de Puppy Sleep:\n\nQué ocurre:\nPasos para reproducirlo:\n"
+  },
+  "en": {
+    "privacyLabel": "Contact privacy",
+    "privacyTitle": "Your privacy",
+    "privacySummary": "José Manuel Casabona (Casaxmore) uses the information you email to answer your request: app support on a contractual basis, and general enquiries on a legitimate-interest basis. Gmail and GitHub provide email and hosting, which may involve international processing. You can exercise your data-protection rights by emailing us.",
+    "privacyDetails": "Read the privacy notice",
+    "privacyFooter": "Privacy",
+    "skip": "Skip to content",
+    "brandSubtitle": "Help & contact",
+    "nav": "Main navigation",
+    "language": "Language",
+    "navFaq": "Frequently asked questions",
+    "navContact": "Contact",
+    "eyebrow": "OFFICIAL SUPPORT · CASAXMORE",
+    "headline": "Need a little help?",
+    "headlineAccent": "We’re right here.",
+    "intro": "Puppy Sleep listens for nighttime sounds, plays your chosen calming routine and keeps a Night Journal. Find help with setup, playback or purchases.",
+    "direct": "A direct line to the developer.",
+    "contactTag": "LET’S TALK",
+    "contactTitle": "A question, an idea. We’re listening.",
+    "contactText": "If something isn’t working as expected or you have a suggestion, send us an email.",
+    "contactButton": "Email support",
+    "mailNote": "Opens your email app.",
+    "prepareTag": "HELP US HELP YOU",
+    "prepareTitle": "Three details make a difference.",
+    "prepareNote": "You can include these in your message.",
+    "deviceTitle": "Your device",
+    "deviceText": "Your iPhone or iPad model, iOS or iPadOS version, and Puppy Sleep app version.",
+    "issueTitle": "What happened",
+    "issueText": "What you were trying to do, what you expected, and what happened instead. A screenshot can help.",
+    "contextTitle": "A little context",
+    "contextText": "Let us know if it concerns a sound, automatic mode, or a purchase. Don’t send passwords or payment details.",
+    "faqTag": "QUICK ANSWERS",
+    "faqTitle": "Before you write.",
+    "faqIntro": "These answers may help you get back to enjoying the app.",
+    "qAutomatic": "Automatic mode isn’t responding?",
+    "aAutomatic": "On the home screen, check that Automatic Mode is on and that the selected routine is available. Allow microphone access in your device settings.",
+    "aAutomaticExtra": "Adjust Night monitor sensitivity in the app’s settings if quiet sounds are missed or background noise triggers playback.",
+    "qSound": "I can’t hear the sound. What should I check?",
+    "aSound": "Try a preview in the sound picker. Check the routine volume, device volume and whether audio is going to headphones or a Bluetooth speaker.",
+    "qPurchase": "I already purchased Premium. How do I restore it?",
+    "aPurchase": "Open Settings in Puppy Sleep and tap “Restore purchases”. Use the same Apple Account you used for the purchase. App updates preserve access to valid purchases.",
+    "aPurchaseExtra": "If access isn’t restored, email us and describe what happens. We don’t need your password or card details.",
+    "qPlan": "What does the Night Journal save?",
+    "aPlan": "The journal shows when sounds triggered a routine and which routine played. Open a session to see its timeline. Premium lets you compare detections across recent sessions.",
+    "aPlanExtra": "The journal stays on your device and does not contain monitored audio.",
+    "qFeedback": "Can I suggest an improvement?",
+    "aFeedback": "Absolutely. Tell us what you would like to do and when it would be useful. Your feedback helps shape the next improvements to Puppy Sleep.",
+    "closingTitle": "Still have a question?",
+    "closingText": "Tell us what’s happening and we’ll look into it with you.",
+    "closingButton": "Contact Casaxmore ↗",
+    "footer": "Support for the iPhone and iPad app.",
+    "pageTitle": "Puppy Sleep · Help & contact",
+    "subject": "Puppy Sleep — Support",
+    "emailBody": "Hello, I need help with Puppy Sleep.\n\nDevice model:\niOS / iPadOS version:\nPuppy Sleep version:\n\nWhat happens:\nSteps to reproduce:\n"
+  }
+};
+  function setLanguage(language){
+    const locale = messages[language] ? language : 'en';
+    const copy = messages[locale];
+    document.documentElement.lang = locale;
+    document.title = copy.pageTitle;
+    document.querySelectorAll('[data-privacy-link]').forEach(link => { link.href = 'privacy.html?lang='+locale; });
+    document.querySelector('meta[name="description"]').content = copy.intro;
+    document.querySelectorAll('[data-i18n]').forEach(element => { element.textContent = copy[element.dataset.i18n]; });
+    document.querySelectorAll('[data-label]').forEach(element => { element.setAttribute('aria-label',copy[element.dataset.label]); });
+    document.querySelectorAll('[data-language]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.language === locale)));
+    document.getElementById('email-support').href = 'mailto:casaxmore@gmail.com?subject='+encodeURIComponent(copy.subject)+'&body='+encodeURIComponent(copy.emailBody);
+  }
+  document.querySelectorAll('[data-language]').forEach(button => button.addEventListener('click',() => setLanguage(button.dataset.language)));
+  const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
+  setLanguage(requestedLanguage || 'en');
+</script>
 </body>
 </html>
